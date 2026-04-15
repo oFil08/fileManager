@@ -1,0 +1,5 @@
+R01;miejski;0;5.0;tak
+R02;górski;2;7.5;nie
+R03;miejski;0;4.5;tak
+R04;elektryczny;1;10.0;nie
+R05;górski;0;6.0;tak
